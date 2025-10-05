@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Resume Service Landing Page</title>
+  <link href="https://fonts.googleapis.com/css?family=Inter:400,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles//hero.css" />
+  <link rel="stylesheet" href="./styles//card.css" />
+</head>
+<body>
+  <!-- Navbar Section -->
+  <header>
+    <div class="logo-area">
+      <img src="assets/logo.png" alt="Company Logo" class="logo" />
+      <div class="brand-text">
+        <span class="brand-name">COMPANY</span><br />
+        <span class="tagline">business tagline</span>
+      </div>
+    </div>
+
+    <button class="menu-toggle" aria-label="Toggle navigation">☰</button>
+
+    <nav class="navbar" aria-label="Main navigation">
+      <div class="nav-links">
+        <a href="#">Home</a>
+        <a href="#">About Us</a>
+        <a href="#">Our Services</a>
+        <a href="#">Pricing</a>
+        <a href="#">FAQ</a>
+      </div>
+      <button class="cta" aria-label="Get a quote">Get A Quote</button>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero-section">
+    <div class="hero-content">
+      <h1 class="main-heading">
+        Your Resume <span class="highlight">Deserves A Yes</span><br />
+        Let’s<br />
+        Make It Happen
+      </h1>
+      <div class="desc">
+        If your resume isn’t getting responses, it's time for an upgrade.<br />
+        Get an ATS-optimized resume crafted by HR experts to help you land more interviews.
+        Our resumes are designed to get your foot in the door and place your name at the top of the shortlist.
+      </div>
+      <div class="btn-group">
+        <a href="#what-you-get" class="btn-outline">RESUME PACKAGES</a>
+        <button class="btn-solid">CONTACT US</button>
+      </div>
+    </div>
+
+    <div class="hero-image">
+      <img src="assets/hero.png" alt="Student" class="hero-img" />
+      <div class="rating-card">
+        <span class="rating-value">4.9</span>
+        <div class="rating-col">
+          <span class="rating-stars">★★★★★</span>
+          <span class="rating-label">Instructor Rating</span>
+        </div>
+      </div>
+
+      <div class="resume-created">
+        <span class="resume-icon">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none">
+            <path d="M2 7l10-4 10 4-10 4-10-4zm2 7v2a4 4 0 0 0 8 0v-2" stroke="#fff" stroke-width="2" fill="none" />
+            <path d="M22 17v-7" stroke="#FA1239" stroke-width="2" fill="none" />
+          </svg>
+        </span>
+        <div>
+          <div class="resume-created-count">260+</div>
+          <div class="resume-created-label">Online Resume Created</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Card Section -->
+  <section id="what-you-get" class="what-you-get">
+    <div class="section-label">What You Get</div>
+    <h2 class="section-title">
+      You’re Not Just Another Applicant And Your Resume Shouldn’t Look Like One
+    </h2>
+
+    <div class="card-grid">
+      <div class="feature-card">
+        <img src="assets/card1.png" alt="ATS Resume Icon" class="feature-icon" />
+        <h3 class="feature-title">A Resume That Passes ATS Filters</h3>
+        <p class="feature-desc">
+          Get a professionally written, keyword-optimized resume that lands in recruiter inboxes—not rejection piles.
+        </p>
+      </div>
+
+      <div class="feature-card">
+        <img src="assets/card2.png" alt="Cover Letter Icon" class="feature-icon" />
+        <h3 class="feature-title">A Cover Letter That Gets Read</h3>
+        <p class="feature-desc">
+          Stand out with a cover letter that speaks directly to the role and reflects your strengths.
+        </p>
+      </div>
+
+      <div class="feature-card">
+        <img src="assets/card3.png" alt="Linkedin Profile Icon" class="feature-icon" />
+        <h3 class="feature-title">A LinkedIn Profile That Works For You</h3>
+        <p class="feature-desc">
+          Attract the right eyes, start conversations, and show up in recruiter searches.
+        </p>
+      </div>
+
+      <div class="feature-card">
+        <img src="assets/card4.png" alt="Interview Confidence Icon" class="feature-icon" />
+        <h3 class="feature-title">Interview Confidence</h3>
+        <p class="feature-desc">
+          Interview preparation with real HR professionals so you speak clearly, confidently, and convincingly.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- JS for Navbar Menu -->
+  <script>
+    const toggleBtn = document.querySelector('.menu-toggle');
+    const navbar = document.querySelector('.navbar');
+    toggleBtn.addEventListener('click', () => {
+      navbar.classList.toggle('active');
+    });
+  </script>
+</body>
+</html>

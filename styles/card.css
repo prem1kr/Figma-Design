@@ -1,0 +1,130 @@
+:root {
+  --card: #fff;
+  --pink: #FA1239;
+  --gray-title: #263238;
+  --gray-text: #282828;
+  --gray-border: #E6E6E6;
+  --badge-bg: #FC4E6A13;
+  --radius: 18px;
+}
+
+body {
+  margin: 0;
+  font-family: "Inter", sans-serif;
+}
+
+.what-you-get {
+  padding: 3.5rem 1rem 2.5rem;
+  background: var(--card);
+  text-align: center;
+}
+
+.section-label {
+  display: inline-block;
+  padding: 0.45em 1.4em;
+  border-radius: 12px;
+  background: var(--badge-bg);
+  color: var(--pink);
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+  font-size: 1.07rem;
+  letter-spacing: 0.3px;
+}
+
+.section-title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--gray-title);
+  margin-bottom: 2.8rem;
+  letter-spacing: -0.5px;
+  line-height: 1.35;
+  padding: 0 1rem;
+}
+
+.card-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+  max-width: 1350px;
+  margin: 0 auto;
+  box-sizing: border-box;
+  cursor: pointer;
+}
+
+.feature-card {
+  background: var(--card);
+  border-radius: var(--radius);
+  box-shadow: 0 4px 20px #fa12391a;
+  padding: 2rem 1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border: 1px solid var(--gray-border);
+  width: 250px;
+  transition: box-shadow 0.18s ease-in-out, transform 0.18s ease-in-out;
+}
+
+.feature-card:hover {
+  box-shadow: 0 8px 34px #fa12393b;
+  transform: translateY(-4px);
+}
+
+.feature-icon {
+  width: 70%;
+  margin-bottom: 1.4rem;
+}
+
+.feature-title {
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  color: var(--gray-title);
+  text-align: center;
+  line-height: 1.3;
+}
+
+.feature-desc {
+  color: var(--gray-text);
+  font-size: 1.05rem;
+  line-height: 1.55;
+  margin: 0;
+  text-align: center;
+  font-weight: 400;
+}
+
+/* Tablet and below */
+@media (max-width: 1100px) {
+  .section-title {
+    font-size: 1.7rem;
+  }
+  .feature-card {
+    width: 45%;
+    max-width: 320px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 700px) {
+  .section-title {
+    font-size: 1.35rem;
+    margin-bottom: 1.5rem;
+  }
+  .feature-card {
+    width: 90%;
+    padding: 1.5rem 1rem;
+  }
+  .feature-icon {
+    width: 60px;
+    margin-bottom: 1rem;
+  }
+}
+
+/* Extra small mobile */
+@media (max-width: 400px) {
+  .section-label { font-size: 0.85rem; }
+  .section-title { font-size: 1rem; padding: 0 3vw;}
+  .feature-title { font-size: 1rem; }
+  .feature-desc { font-size: 0.9rem; }
+  .feature-icon { width: 48px; }
+}
